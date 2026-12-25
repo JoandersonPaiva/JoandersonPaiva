@@ -1,29 +1,30 @@
-## Olá! Eu sou o Joanderson 👋
-- 🔭 Desenvolvedor back-end em Java | Python | Node.js | Typescript
+<div align="center">
 
- <div>
-  <a href="https://github.com/JoandersonPaiva">
-</div>
- <div style="display: inline_block"><br>
-  <img align="center" alt="Joanderson-Java" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg">
-  <img align="center" alt="Joanderson-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Joanderson-Node" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-plain.svg">
-  <img align="center" alt="Joanderson-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Joanderson-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Joanderson-Angular" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg">
-  <img align="center" alt="Joanderson-Nest" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg">
-  <img align="center" alt="Joanderson-Mysql" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
-  <img align="center" alt="Joanderson-Mongodb" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-plain.svg">
-  <img align="center" alt="Joanderson-Git" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg">
-  <img align="center" alt="Joanderson-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Joanderson-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Joanderson-Docker" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original-wordmark.svg">
-  <img align="center" alt="Joanderson-Linux" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/linux/linux-original.svg">
-  <img align="center" alt="Joanderson-Bash" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/bash/bash-original.svg">
-  <img align="center" alt="Joanderson-kubernetes" height="30" width="40" src="https://github.com/devicons/devicon/blob/master/icons/kubernetes/kubernetes-plain-wordmark.svg">
+# Joanderson Paiva
 
-  ##
-  
-<div>
- <a href="https://www.linkedin.com/in/joanderson-machado/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+### Desenvolvedor Full Stack
+
+Desenvolvo aplicações web de ponta a ponta: interfaces modernas, APIs em **Java**,<br>
+dados em **PostgreSQL** e infraestrutura em nuvem.
+
+<a href="https://www.linkedin.com/in/joanderson-machado/"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+
 </div>
+
+## Tecnologias
+
+| Área | Ferramentas |
+| :--- | :--- |
+| **Front-end** | <img src="./assets/frontend.svg" height="40" alt="Ícones de front-end"><br>React, Next.js, Angular, Vue.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS |
+| **Back-end** | <img src="./assets/backend.svg" height="40" alt="Ícones de back-end"><br>**Java**, Node.js, NestJS, Python |
+| **Bancos de dados** | <img src="./assets/dados.svg" height="40" alt="Ícones de bancos de dados"><br>**PostgreSQL**, MySQL, MongoDB |
+| **Cloud** | <img src="./assets/cloud.svg" height="40" alt="Ícones de cloud"><br>AWS, Google Cloud, Azure |
+| **DevOps** | <img src="./assets/devops.svg" height="40" alt="Ícones de DevOps"><br>Docker, Kubernetes, Linux, Bash, Git |
+| **IA no desenvolvimento** | <img src="./assets/ia.svg" height="40" alt="Ícones de IA"><br>Claude Code, Codex, GitHub Copilot |
+
+## Contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg">
+  <img alt="Gráfico 3D das minhas contribuições no GitHub nos últimos 12 meses" src="./profile-3d-contrib/profile-green.svg" width="100%">
+</picture>
